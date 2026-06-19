@@ -1,0 +1,840 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3201214728978404770
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6851111049941966497}
+  - component: {fileID: 4629424213400204194}
+  m_Layer: 0
+  m_Name: ArenaBuilder
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6851111049941966497
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3201214728978404770}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4406550236652286070}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4629424213400204194
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3201214728978404770}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c828950deb12d3f468416e2130997688, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArenaBuilder
+  arenaWidth: 60
+  arenaLength: 100
+  wallHeight: 20
+  wallThickness: 1
+  groundLayerName: Ground
+  wallLayerName: Wall
+  goalTriggerLayerName: GoalTrigger
+  goalWidth: 10
+  goalHeight: 4
+  goalDepth: 3
+  buildCeiling: 1
+  ceilingVisible: 0
+  ceilingThickness: 0.5
+  ceilingMaterial: {fileID: 0}
+  closeGoalBack: 1
+  closeGoalSides: 1
+  closeGoalTop: 1
+  closeGoalFloor: 1
+  goalWallThickness: 0.5
+  goalFloorThickness: 0
+  floorThickness: 0.1
+  extendFloorIntoGoals: 1
+  spawnZOffset: 12
+  spawnXSpacing: 6
+  spawnY: 2
+  ballSpawnHeight: 1
+  floorPhysicMaterial: {fileID: 13400000, guid: 83c4c4aa231fe1b4fa15e78de8d3c33a, type: 2}
+  wallPhysicMaterial: {fileID: 13400000, guid: d49f47cfca4de93459e9b8daab1b397a, type: 2}
+  floorMaterial: {fileID: 2100000, guid: 1bb3c2b002ce835468fac0495295374d, type: 2}
+  wallMaterial: {fileID: 2100000, guid: aebb41e652dbce044b044de106ba59bc, type: 2}
+  blueGoalMaterial: {fileID: 2100000, guid: a206d266ef4f37c4cb07e98ccfc54812, type: 2}
+  orangeGoalMaterial: {fileID: 2100000, guid: 8a376c37dd302fa45b602e5d75e70aca, type: 2}
+  rebuildOnPlay: 1
+--- !u!1 &4565114315029373357
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4406550236652286070}
+  - component: {fileID: 7996336592880526652}
+  m_Layer: 0
+  m_Name: TrainingArena
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4406550236652286070
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4565114315029373357}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.55065, y: 11.106, z: 0.43375}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6851111049941966497}
+  - {fileID: 8440501885445060385}
+  - {fileID: 2404301652149032267}
+  - {fileID: 2671538749240345234}
+  - {fileID: 7077466535677692217}
+  - {fileID: 727006385633518611}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7996336592880526652
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4565114315029373357}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f368cbffb9294aa49b0717c687abefe8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FootballTrainingArenaController
+  ballRb: {fileID: 2026263080008023999}
+  blueAgents:
+  - {fileID: 7950751800894094192}
+  - {fileID: 7644934485318118569}
+  orangeAgents:
+  - {fileID: 3257021097666946818}
+  - {fileID: 4980327299863595560}
+  orangeDummies: []
+  currentLesson: 3
+  useDummyInLesson3: 0
+  arenaWidth: 60
+  arenaLength: 100
+  goalDepth: 8
+  maxEpisodeSeconds: 120
+  outOfBoundsY: -5
+  ballHeight: 1
+  lesson0BallDistance: 8
+  nearbyBallRadius: 5
+  halfFieldBallRadius: 15
+  lesson4InitialBallSpeed: 4
+  lesson5InitialBallSpeed: 7
+  scoreReward: 5
+  concedePenalty: -5
+  timeoutPenalty: -1
+  endEpisodeOnGoal: 1
+  demoEndEpisodeOnBallTouch: 0
+  demoBallTouchReward: 1
+  useDemoBallSpawn: 0
+  demoBallMinForwardDistance: 7
+  demoBallMaxForwardDistance: 18
+  demoBallLateralRange: 8
+  demoBallHeight: 1
+  demoRandomizeKartRotationSlightly: 0
+  demoKartYawNoiseDegrees: 15
+  groundMask:
+    serializedVersion: 2
+    m_Bits: 64
+  ballSpawnHeightAboveGround: 1
+  ballGroundRayStartHeight: 30
+  ballGroundRayDistance: 80
+  demoBallStartsMoving: 1
+  demoBallMinInitialSpeed: 6
+  demoBallMaxInitialSpeed: 18
+  demoBallGoalBias: 0.65
+  demoBallRandomDirectionWeight: 0.35
+  useCenterBallSpawn: 1
+  centerBallSpawnRadius: 8
+  centerBallStartsMoving: 1
+  centerBallMinSpeed: 15
+  centerBallMaxSpeed: 50
+  kartSpawnHeightAboveGround: 0.8
+  kartGroundRayStartHeight: 30
+  kartGroundRayDistance: 80
+  ignoreTeammatePhysicalCollisions: 1
+  enableTeamplayRewards: 1
+  passReceiverReward: 0.8
+  passSenderReward: 0.5
+  interceptedPassPenalty: -0.5
+  interceptionReward: 0.8
+  minPassDistance: 6
+  minPassTime: 0.25
+  maxPassTime: 5
+  wallPlayReceiverReward: 0.4
+  wallPlaySenderReward: 0.25
+  defensiveChallengeReward: 0.15
+  offBallOpponentCollisionPenalty: -0.05
+  opponentBallCarrierRadius: 5
+  episodeStartGraceSeconds: 0.5
+  arenaRoot: {fileID: 0}
+  verboseLogs: 0
+--- !u!1001 &1151064875586622012
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4406550236652286070}
+    m_Modifications:
+    - target: {fileID: 4910263262361149010, guid: 8bfec27c2e968394eb3e9b994b307b24, type: 3}
+      propertyPath: m_Name
+      value: TrainingBall
+      objectReference: {fileID: 0}
+    - target: {fileID: 8852890328491009309, guid: 8bfec27c2e968394eb3e9b994b307b24, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -11.32
+      objectReference: {fileID: 0}
+    - target: {fileID: 8852890328491009309, guid: 8bfec27c2e968394eb3e9b994b307b24, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -11.106
+      objectReference: {fileID: 0}
+    - target: {fileID: 8852890328491009309, guid: 8bfec27c2e968394eb3e9b994b307b24, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 4.13
+      objectReference: {fileID: 0}
+    - target: {fileID: 8852890328491009309, guid: 8bfec27c2e968394eb3e9b994b307b24, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8852890328491009309, guid: 8bfec27c2e968394eb3e9b994b307b24, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8852890328491009309, guid: 8bfec27c2e968394eb3e9b994b307b24, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8852890328491009309, guid: 8bfec27c2e968394eb3e9b994b307b24, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8852890328491009309, guid: 8bfec27c2e968394eb3e9b994b307b24, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8852890328491009309, guid: 8bfec27c2e968394eb3e9b994b307b24, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8852890328491009309, guid: 8bfec27c2e968394eb3e9b994b307b24, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8bfec27c2e968394eb3e9b994b307b24, type: 3}
+--- !u!54 &2026263080008023999 stripped
+Rigidbody:
+  m_CorrespondingSourceObject: {fileID: 1434357925389331843, guid: 8bfec27c2e968394eb3e9b994b307b24, type: 3}
+  m_PrefabInstance: {fileID: 1151064875586622012}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8440501885445060385 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8852890328491009309, guid: 8bfec27c2e968394eb3e9b994b307b24, type: 3}
+  m_PrefabInstance: {fileID: 1151064875586622012}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1852085215946921507
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4406550236652286070}
+    m_Modifications:
+    - target: {fileID: -2080538907169257922, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: TeamId
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -2080538907169257922, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_Model
+      value: 
+      objectReference: {fileID: 5022602860645237092, guid: 0d0c6d19fef68a44ea74e76771e4a490, type: 3}
+    - target: {fileID: -2080538907169257922, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_BehaviorType
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2152662173891852867, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_Name
+      value: TrainingKartOrange0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3783215957613277473, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: team
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3783215957613277473, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: wallMask.m_Bits
+      value: 256
+      objectReference: {fileID: 0}
+    - target: {fileID: 3783215957613277473, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: playerMask.m_Bits
+      value: 128
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.229
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -11.124
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.10437998
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ca8838904a5847f4ea67025772771551, type: 3}
+--- !u!114 &3257021097666946818 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3783215957613277473, guid: ca8838904a5847f4ea67025772771551, type: 3}
+  m_PrefabInstance: {fileID: 1852085215946921507}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14c4451570b03fd488ec854cf934e3e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FootballAgent
+--- !u!4 &7077466535677692217 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+  m_PrefabInstance: {fileID: 1852085215946921507}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6545437238219901521
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4406550236652286070}
+    m_Modifications:
+    - target: {fileID: -2080538907169257922, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_Model
+      value: 
+      objectReference: {fileID: 5022602860645237092, guid: 0d0c6d19fef68a44ea74e76771e4a490, type: 3}
+    - target: {fileID: -2080538907169257922, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_BehaviorType
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2152662173891852867, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_Name
+      value: TrainingKartBlue0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3783215957613277473, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: wallMask.m_Bits
+      value: 256
+      objectReference: {fileID: 0}
+    - target: {fileID: 3783215957613277473, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: playerMask.m_Bits
+      value: 128
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -20.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -11.106
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 1136880769114770177, guid: ca8838904a5847f4ea67025772771551, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2152662173891852867, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3082113739590791458}
+    - targetCorrespondingSourceObject: {fileID: 2152662173891852867, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9177574039607844913}
+  m_SourcePrefab: {fileID: 100100000, guid: ca8838904a5847f4ea67025772771551, type: 3}
+--- !u!4 &2404301652149032267 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+  m_PrefabInstance: {fileID: 6545437238219901521}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &5118862878107529234 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2152662173891852867, guid: ca8838904a5847f4ea67025772771551, type: 3}
+  m_PrefabInstance: {fileID: 6545437238219901521}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3082113739590791458
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5118862878107529234}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d1c4e0b1822b495aa52bc52839ecb30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.ML-Agents::Unity.MLAgents.Policies.BehaviorParameters
+  m_BrainParameters:
+    VectorObservationSize: 1
+    NumStackedVectorObservations: 1
+    m_ActionSpec:
+      m_NumContinuousActions: 0
+      BranchSizes: 01000000
+    VectorActionSize: 01000000
+    VectorActionDescriptions: []
+    VectorActionSpaceType: 0
+    hasUpgradedBrainParametersWithActionSpec: 1
+  m_Model: {fileID: 0}
+  m_InferenceDevice: 0
+  m_BehaviorType: 0
+  m_BehaviorName: My Behavior
+  TeamId: 0
+  m_UseChildSensors: 1
+  m_UseChildActuators: 1
+  m_DeterministicInference: 0
+  m_ObservableAttributeHandling: 0
+--- !u!114 &9177574039607844913
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5118862878107529234}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14c4451570b03fd488ec854cf934e3e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FootballAgent
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 0
+  arena: {fileID: 0}
+  team: 0
+  slot: 0
+  positionNorm: 60
+  velocityNorm: 30
+  maxObservedPlayers: 3
+  playerObservationRadius: 35
+  playerMask:
+    serializedVersion: 2
+    m_Bits: 0
+  observeWalls: 1
+  wallMask:
+    serializedVersion: 2
+    m_Bits: 0
+  wallRayDistance: 12
+  wallRayHeight: 0.7
+  timePenaltyPerSecond: -0.005
+  approachBallReward: 0.003
+  ballProgressReward: 0.01
+  ballVelocityToGoalReward: 0.002
+  faceBallReward: 0.0005
+  touchBallReward: 0.25
+  wallHitPenalty: -0.05
+  idlePenalty: -0.001
+  velocityTowardBallReward: 0.0015
+  kickVelocityReward: 0.15
+  kickDirectionReward: 0.3
+  strongKickSpeedThreshold: 6
+  repeatedTouchPenalty: -0.08
+  touchCooldownSeconds: 0.75
+  steeringChangePenalty: -0.002
+  throttleChangePenalty: -0.001
+  kartCollisionPenalty: -0.03
+  sustainedKartContactPenaltyPerSecond: -0.08
+  cornerPinPenaltyPerSecond: -0.2
+  contactGraceSeconds: 0.3
+  stuckContactSpeedThreshold: 0.7
+  trainingMode: 1
+--- !u!114 &7950751800894094192 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3783215957613277473, guid: ca8838904a5847f4ea67025772771551, type: 3}
+  m_PrefabInstance: {fileID: 6545437238219901521}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5118862878107529234}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14c4451570b03fd488ec854cf934e3e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FootballAgent
+--- !u!1001 &6816459404492529032
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4406550236652286070}
+    m_Modifications:
+    - target: {fileID: -2080538907169257922, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_Model
+      value: 
+      objectReference: {fileID: 5022602860645237092, guid: 0d0c6d19fef68a44ea74e76771e4a490, type: 3}
+    - target: {fileID: -2080538907169257922, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_BehaviorType
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2152662173891852867, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_Name
+      value: TrainingKartBlue1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3783215957613277473, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: slot
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3783215957613277473, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: wallMask.m_Bits
+      value: 256
+      objectReference: {fileID: 0}
+    - target: {fileID: 3783215957613277473, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: playerMask.m_Bits
+      value: 128
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -16.42
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -11.106
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 1136880769114770177, guid: ca8838904a5847f4ea67025772771551, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2152662173891852867, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8181427165858818535}
+    - targetCorrespondingSourceObject: {fileID: 2152662173891852867, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6026952535243065198}
+  m_SourcePrefab: {fileID: 100100000, guid: ca8838904a5847f4ea67025772771551, type: 3}
+--- !u!4 &2671538749240345234 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+  m_PrefabInstance: {fileID: 6816459404492529032}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &4847886821765130187 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2152662173891852867, guid: ca8838904a5847f4ea67025772771551, type: 3}
+  m_PrefabInstance: {fileID: 6816459404492529032}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8181427165858818535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4847886821765130187}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d1c4e0b1822b495aa52bc52839ecb30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.ML-Agents::Unity.MLAgents.Policies.BehaviorParameters
+  m_BrainParameters:
+    VectorObservationSize: 1
+    NumStackedVectorObservations: 1
+    m_ActionSpec:
+      m_NumContinuousActions: 0
+      BranchSizes: 01000000
+    VectorActionSize: 01000000
+    VectorActionDescriptions: []
+    VectorActionSpaceType: 0
+    hasUpgradedBrainParametersWithActionSpec: 1
+  m_Model: {fileID: 0}
+  m_InferenceDevice: 0
+  m_BehaviorType: 0
+  m_BehaviorName: My Behavior
+  TeamId: 0
+  m_UseChildSensors: 1
+  m_UseChildActuators: 1
+  m_DeterministicInference: 0
+  m_ObservableAttributeHandling: 0
+--- !u!114 &6026952535243065198
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4847886821765130187}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14c4451570b03fd488ec854cf934e3e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FootballAgent
+  agentParameters:
+    maxStep: 0
+  hasUpgradedFromAgentParameters: 1
+  MaxStep: 0
+  arena: {fileID: 0}
+  team: 0
+  slot: 0
+  positionNorm: 60
+  velocityNorm: 30
+  maxObservedPlayers: 3
+  playerObservationRadius: 35
+  playerMask:
+    serializedVersion: 2
+    m_Bits: 0
+  observeWalls: 1
+  wallMask:
+    serializedVersion: 2
+    m_Bits: 0
+  wallRayDistance: 12
+  wallRayHeight: 0.7
+  timePenaltyPerSecond: -0.005
+  approachBallReward: 0.003
+  ballProgressReward: 0.01
+  ballVelocityToGoalReward: 0.002
+  faceBallReward: 0.0005
+  touchBallReward: 0.25
+  wallHitPenalty: -0.05
+  idlePenalty: -0.001
+  velocityTowardBallReward: 0.0015
+  kickVelocityReward: 0.15
+  kickDirectionReward: 0.3
+  strongKickSpeedThreshold: 6
+  repeatedTouchPenalty: -0.08
+  touchCooldownSeconds: 0.75
+  steeringChangePenalty: -0.002
+  throttleChangePenalty: -0.001
+  kartCollisionPenalty: -0.03
+  sustainedKartContactPenaltyPerSecond: -0.08
+  cornerPinPenaltyPerSecond: -0.2
+  contactGraceSeconds: 0.3
+  stuckContactSpeedThreshold: 0.7
+  trainingMode: 1
+--- !u!114 &7644934485318118569 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3783215957613277473, guid: ca8838904a5847f4ea67025772771551, type: 3}
+  m_PrefabInstance: {fileID: 6816459404492529032}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4847886821765130187}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14c4451570b03fd488ec854cf934e3e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FootballAgent
+--- !u!1001 &8186703634699664137
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4406550236652286070}
+    m_Modifications:
+    - target: {fileID: -2080538907169257922, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: TeamId
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -2080538907169257922, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_Model
+      value: 
+      objectReference: {fileID: 5022602860645237092, guid: 0d0c6d19fef68a44ea74e76771e4a490, type: 3}
+    - target: {fileID: -2080538907169257922, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_BehaviorType
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2152662173891852867, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_Name
+      value: TrainingKartOrange1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3783215957613277473, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: slot
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3783215957613277473, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: team
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3783215957613277473, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: wallMask.m_Bits
+      value: 256
+      objectReference: {fileID: 0}
+    - target: {fileID: 3783215957613277473, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: playerMask.m_Bits
+      value: 128
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -5.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -11.124
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.10437998
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ca8838904a5847f4ea67025772771551, type: 3}
+--- !u!4 &727006385633518611 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8902450844059590426, guid: ca8838904a5847f4ea67025772771551, type: 3}
+  m_PrefabInstance: {fileID: 8186703634699664137}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4980327299863595560 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3783215957613277473, guid: ca8838904a5847f4ea67025772771551, type: 3}
+  m_PrefabInstance: {fileID: 8186703634699664137}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14c4451570b03fd488ec854cf934e3e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FootballAgent

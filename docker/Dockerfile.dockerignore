@@ -1,0 +1,8 @@
+**
+
+!Server/
+!Server/Build/
+!Server/Build/**
+
+!Build/
+!Build/**

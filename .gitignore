@@ -1,0 +1,67 @@
+# ===============
+# Unity generati
+# ===============
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]serSettings/
+/[Mm]emoryCaptures/
+
+# ===============
+# File IDE (VS Code, Visual Studio, Rider)
+# ===============
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Cartelle specifiche degli IDE
+.vscode/
+.idea/
+.vs/
+ExportedObj/
+
+# ===============
+# File generati dal Sistema Operativo
+# ===============
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ===============
+# Crash reports
+# ===============
+sysinfo.txt
+crash_info.txt
+
+# ===============
+# Python / ML-Agents
+# ===============
+venv/
+.venv/
+tensorboard_export/all_scalars.csv
+
+# ===============
+# LaTex
+# ===============
+*.tex
+*.bib
+*.ttf

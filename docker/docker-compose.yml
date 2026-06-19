@@ -1,0 +1,24 @@
+services:
+  kartfootball-server:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      args:
+        SERVER_BUILD_DIR: ${SERVER_BUILD_DIR:-Server/Build}
+    image: kartfootball-server:latest
+    container_name: kartfootball-server
+    restart: unless-stopped
+
+    ports:
+      - "${GAME_PORT:-7778}:7778/udp"
+      - "${WEBUI_PORT:-8086}:8086/tcp"
+
+    volumes:
+      - ../config:/app/config:ro
+      - ../results:/app/results
+      - ../Server/Logs:/app/Server/Logs
+
+    environment:
+      TZ: ${TZ:-Europe/Rome}
+
+    stop_grace_period: 30s

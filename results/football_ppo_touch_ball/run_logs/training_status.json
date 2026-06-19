@@ -1,0 +1,68 @@
+{
+    "lesson_stage": {
+        "lesson_num": 0
+    },
+    "FootballAgent": {
+        "checkpoints": [
+            {
+                "steps": 2249904,
+                "file_path": "results\\football_ppo_touch_ball\\FootballAgent\\FootballAgent-2249904.onnx",
+                "reward": 2.7576116067451117,
+                "creation_time": 1781137117.139507,
+                "auxillary_file_paths": [
+                    "results\\football_ppo_touch_ball\\FootballAgent\\FootballAgent-2249904.pt"
+                ]
+            },
+            {
+                "steps": 2499970,
+                "file_path": "results\\football_ppo_touch_ball\\FootballAgent\\FootballAgent-2499970.onnx",
+                "reward": 2.8262950159519553,
+                "creation_time": 1781137278.5985742,
+                "auxillary_file_paths": [
+                    "results\\football_ppo_touch_ball\\FootballAgent\\FootballAgent-2499970.pt"
+                ]
+            },
+            {
+                "steps": 2749926,
+                "file_path": "results\\football_ppo_touch_ball\\FootballAgent\\FootballAgent-2749926.onnx",
+                "reward": 2.86742873871622,
+                "creation_time": 1781137463.5007172,
+                "auxillary_file_paths": [
+                    "results\\football_ppo_touch_ball\\FootballAgent\\FootballAgent-2749926.pt"
+                ]
+            },
+            {
+                "steps": 2999973,
+                "file_path": "results\\football_ppo_touch_ball\\FootballAgent\\FootballAgent-2999973.onnx",
+                "reward": 3.330692145973444,
+                "creation_time": 1781137660.0376465,
+                "auxillary_file_paths": [
+                    "results\\football_ppo_touch_ball\\FootballAgent\\FootballAgent-2999973.pt"
+                ]
+            },
+            {
+                "steps": 3000174,
+                "file_path": "results\\football_ppo_touch_ball\\FootballAgent\\FootballAgent-3000174.onnx",
+                "reward": 3.4256421792507172,
+                "creation_time": 1781137660.1292543,
+                "auxillary_file_paths": [
+                    "results\\football_ppo_touch_ball\\FootballAgent\\FootballAgent-3000174.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 3000174,
+            "file_path": "results\\football_ppo_touch_ball\\FootballAgent.onnx",
+            "reward": 3.4256421792507172,
+            "creation_time": 1781137660.1292543,
+            "auxillary_file_paths": [
+                "results\\football_ppo_touch_ball\\FootballAgent\\FootballAgent-3000174.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.7.1+cu118"
+    }
+}
